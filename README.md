@@ -1,4 +1,4 @@
-# Employee-management-system.# EmployeeHub – Employee Management System
+ EmployeeHub – Employee Management System
 
 A responsive web dashboard for managing employee records. HR staff can see headcount numbers, search and filter employees, view full employee profiles, add new employees, edit or delete existing ones, and change a few directory settings.
 
